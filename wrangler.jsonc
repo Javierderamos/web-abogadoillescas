@@ -1,0 +1,12 @@
+{
+  "name": "web-abogadoillescas",
+  "compatibility_date": "2026-12-23",
+  "main": "cloudflare/worker.mjs",
+  "workers_dev": true,
+  "preview_urls": true,
+  "assets": {
+    "directory": "./.cloudflare-dist",
+    "binding": "ASSETS",
+    "html_handling": "none"
+  }
+}
